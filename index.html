@@ -1157,7 +1157,7 @@ function ligCiz() {
   } else if (ligDurum === "bagli") {
     tablo = `<div class="panel">Bu hafta henüz kimse XP toplamadı. Bir ders bitir, tabloda ilk sen görün.</div>`;
   } else {
-    tablo = `<div class="panel"><h3>Lig bu görünümde kapalı</h3><p class="not" style="margin-top:0">${ligDurum === "salt" ? "Bu linki sadece görüntüleme izniyle açtın; puanın tabloya yazılamıyor. Uygulamanın sahibinden düzenleme ya da katkı izni iste." : ligDurum === "bekle" ? "Lig tablosu yükleniyor..." : "Telefon sürümünde lig şimdilik kapalı. XP'n, rütben ve rekorların bu telefonda saklanıyor."}</p></div>`;
+    tablo = `<div class="panel"><h3>Lig bu görünümde kapalı</h3><p class="not" style="margin-top:0">${ligDurum === "salt" ? "Bu linki sadece görüntüleme izniyle açtın; puanın tabloya yazılamıyor. Uygulamanın sahibinden düzenleme ya da katkı izni iste." : ligDurum === "bekle" ? "Lig tablosu yükleniyor..." : "Bu sürümde lig şimdilik kapalı. XP'n, rütben ve rekorların bu cihazda saklanıyor."}</p></div>`;
   }
   $("#s-lig").innerHTML = `<div class="lig-sahne"><i class="daire d1"></i><i class="daire d2"></i>${ligRozet(S.lig, 96)}
     <div><h1>${esc(LIGLER[S.lig])} ligi</h1><p>Bu hafta ${benHafta} XP topladın${benIdx >= 0 ? `, ${n} kişi arasında ${benIdx + 1}. sıradasın` : ""}. Hafta pazartesi sıfırlanır.</p><div class="basamaklar">${LIGLER.map((l, i) => `<span class="${i === S.lig ? "ben" : ""}">${esc(l)}</span>`).join("")}</div></div></div>
